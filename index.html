@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Nicholas 1st website</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: black;
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            color: cyan;
+        }
+
+        h2 {
+            color: gold;
+        }
+
+        a {
+            color: lime;
+            font-size: 20px;
+        }
+
+        button {
+            font-size: 18px;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 10px;
+        }
+
+    nav {
+        position: sticky;
+        top: 0;
+        background-color: black;
+        padding: 15px;
+        font-size: 20px;
+}
+    </style>
+
+</head>
+
+<body>
+
+<button onclick="checkpassword()">Enter Password</button>   
+
+<div  id="bio" style="display:none">
+
+<nav>
+    <a href="#about">About Me</a>|
+    <a href="#favorite">Favorite</a>
+</nav>
+
+
+
+<h1>Hello Guys</h1>
+    <p>Welcome to my first website. I am learning how to code and this is my first project. I hope you like it!</p>
+    <p>Feel free to explore and let me know if you have any suggestions for improvement.</p>
+<img src="200.gif" alt="My Image">
+<img src="mason-panda.png" alt="mason panda">
+
+
+<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br>
+
+
+<h2 id="about">About Me</h2>
+    <p>I like roblox,valorant,minecraft, and soccer.</p>
+    <p>I am 15 years old and i am a sophomore.</p>
+    <p>I take computer class at my high school.</p>
+
+
+<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br>   
+<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br>
+
+<h2 id="favorite">Favorite</h2>
+    <p>My favorite games are:</p>
+    <ul>
+        <li>Roblox</li>
+        <li>Valorant</li>
+        <li>Minecraft</li>
+    </ul>
+    <p>My favorite animes are:</p>
+    <ul>
+        <li>JoJo's Bizarre Adventure</li>
+        <li>Black Clover</li>
+        <li>Cyberpunk: Edgerunners</li>
+    </ul>
+</div>
+   
+<script>
+    function checkpassword() {
+        var password = prompt("Enter the password:");
+        if (password === "1234") {
+            document.getElementById("bio").style.display = "block";
+            alert("Password correct! You can now access the restricted content.");
+        } else {
+            alert("Incorrect password. Please try again.");
+        }    }
+</script>
+
+</body>
+</html>
